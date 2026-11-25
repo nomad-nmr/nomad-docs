@@ -18,6 +18,7 @@ import uclLogo from '../../static/img/ucl-logo.png'
 import imperialLogo from '../../static/img/imperial-logo.png'
 import southamptonLogo from '../../static/img/southampton-logo.png'
 import edinburghLogo from '../../static/img/edinburgh-logo.png'
+import psdiLogo from '../../static/img/PSDI-logo.png'
 
 import classes from './Credits.module.css'
 
@@ -48,6 +49,13 @@ const credits = () => {
           </Link>
           <Link to='https://www.imperial.ac.uk/chemistry/research/facilities/nmr/'>
             <img src={edinburghLogo} alt='Edinburgh Logo' />
+          </Link>
+          <Link to='https://www.psdi.ac.uk/'>
+            <img
+              src={psdiLogo}
+              alt='PSDI Logo'
+              style={{ width: '233px', backgroundColor: '#fff' }}
+            />
           </Link>
         </div>
       </div>
