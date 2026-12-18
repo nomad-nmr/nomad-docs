@@ -89,16 +89,17 @@ Features that move NOMAD towards an all-in-one tool for NMR facilities. None are
 
 ## Ongoing: improvements requested by labs
 
-Many open issues on GitHub come from lab feedback on the submission and accounting workflows. We work through these alongside the items above, and a release with several quick improvements is planned before the end of 2026. Before each steering committee review, every lab can name its top two or three, and the committee helps decide which to prioritise.
+Many open issues on GitHub come from lab feedback on the submission and accounting workflows. We work through these alongside the items above. Before each steering committee review, every lab can name its top two or three, and the committee helps decide which to prioritise.
 
-Currently on the list:
+The release with quick improvements promised for the end of 2026 came out as **[v3.8.1](https://github.com/nomad-nmr/nomad-server/releases/tag/v3.8.1)** on 18 December 2026.
 
-- **Quick wins, likely in the next release:** a copy entry button in the submit workflow (#274, Edinburgh and Imperial). The feature already exists elsewhere in NOMAD, so this is a small change.
-- **Fixes under investigation:** raw and processed data from some manual experiments (such as DOSY and STD) are not being archived correctly.
+- **Delivered in v3.8.1:**
+  - a copy entry button in the submit workflow (#274, Edinburgh and Imperial)
+  - night experiment permissions for all users (#330, Edinburgh), together with booking batch rack samples into the night queue (#369, Edinburgh)
+  - counting samples in the accounting (#395, Southampton)
+- **Investigated:** raw and processed data from some manual experiments (such as DOSY and STD) not being archived correctly (#396). We could not reproduce this on the St Andrews production server, so the issue has been closed. If you still see the problem, please reopen the issue or let us know.
 - **Suggested, not yet discussed by the committee:**
-  - night experiment permissions for all users (#330, Edinburgh)
-  - resubmitting batch samples (#367, Edinburgh)
-  - counting "samples" in the accounting (Southampton)
+  - resubmitting batch samples that did not fail, for example to add experiments after the sample has run (#367, Edinburgh)
 
 ## How this roadmap is kept
 
@@ -106,4 +107,4 @@ Currently on the list:
 - Changes to roadmap priorities go through the proposal process described in **[Governance](./index.md#4-decision-making)**, and the outcome is recorded in the decision log.
 - Day-to-day development is tracked on the **[GitHub project board](https://github.com/orgs/nomad-nmr/projects/1)**. You don't need an account to view it.
 
-*Last updated: October 2026.*
+*Last updated: December 2026.*
